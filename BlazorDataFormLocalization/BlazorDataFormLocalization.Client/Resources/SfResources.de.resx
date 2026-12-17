@@ -120,7 +120,7 @@
   <data name="Calendar_Today" xml:space="preserve">
     <value>Heute</value>
   </data>
-  <data name="DaaForm_DateOfBirth" xml:space="preserve">
+  <data name="DataForm_DateOfBirth" xml:space="preserve">
     <value>Geburtsdatum</value>
   </data>
   <data name="DataForm_AcceptTerms" xml:space="preserve">

@@ -29,7 +29,7 @@ namespace BlazorDataFormLocalization.Client.Resources {
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal SfResources() {
+        public SfResources() {
         }
         
         /// <summary>
@@ -61,15 +61,6 @@ namespace BlazorDataFormLocalization.Client.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Date of Birth.
-        /// </summary>
-        public static string DaaForm_DateOfBirth {
-            get {
-                return ResourceManager.GetString("DaaForm_DateOfBirth", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Accept the terms and conditions.
         /// </summary>
         public static string DataForm_AcceptTerms {
@@ -84,6 +75,15 @@ namespace BlazorDataFormLocalization.Client.Resources {
         public static string DataForm_AcceptTerms_Error {
             get {
                 return ResourceManager.GetString("DataForm_AcceptTerms_Error", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Date of Birth.
+        /// </summary>
+        public static string DataForm_DateOfBirth {
+            get {
+                return ResourceManager.GetString("DataForm_DateOfBirth", resourceCulture);
             }
         }
         

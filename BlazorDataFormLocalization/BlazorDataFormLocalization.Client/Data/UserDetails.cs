@@ -23,7 +23,7 @@ namespace BlazorDataFormLocalization.Data
         [Required(ErrorMessageResourceName = "DataForm_Password_Error", ErrorMessageResourceType = typeof(SfResources))]
         public string Password { get; set; }
 
-        [Display(ResourceType = typeof(SfResources), Name = "DaaForm_DateOfBirth")]
+        [Display(ResourceType = typeof(SfResources), Name = "DataForm_DateOfBirth")]
         [Required(ErrorMessageResourceName = "DataForm_DateOfBirth_Error", ErrorMessageResourceType = typeof(SfResources))]
         public DateTime? DateOfBirth { get; set; }
 
